@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Smalsusis Vilkelis</title><link>https://rss.gytis.here/vilkelis/</link><atom:link href="https://rss.gytis.here/vilkelis/apple.xml" rel="self" type="application/rss+xml"/><language>lt</language><description>Smalsusis Vilkelis pasakoja Lietuvos istoriją ir padavimus vaikams nuo 3 metų ir visai šeimai. Kiekvienoje istorijoje – vienas įvykis ar padavimas, papasakotas lėtai ir paprastai, su ramia muzika ir vienu nauju žodžiu. Istorijos paremtos Visuotinės lietuvių enciklopedijos ir LRT šaltiniais. Balsas sukurtas dirbtiniu intelektu.</description><itunes:author>Smalsusis Vilkelis</itunes:author><itunes:owner><itunes:name>Smalsusis Vilkelis</itunes:name><itunes:email>vilkelis@gytis.here</itunes:email></itunes:owner><itunes:image href="https://rss.gytis.here/vilkelis/cover.jpg"/><itunes:category text="Kids &amp; Family"><itunes:category text="Stories for Kids"/></itunes:category><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Smalsusis Vilkelis</title><link>https://rss.vilkelis.app/vilkelis/</link><atom:link href="https://rss.vilkelis.app/vilkelis/apple.xml" rel="self" type="application/rss+xml"/><language>lt</language><description>Smalsusis Vilkelis pasakoja Lietuvos istoriją ir padavimus vaikams nuo 3 metų ir visai šeimai. Kiekvienoje istorijoje – vienas įvykis ar padavimas, papasakotas lėtai ir paprastai, su ramia muzika ir vienu nauju žodžiu. Istorijos paremtos Visuotinės lietuvių enciklopedijos ir LRT šaltiniais. Balsas sukurtas dirbtiniu intelektu.</description><itunes:author>Smalsusis Vilkelis</itunes:author><itunes:owner><itunes:name>Smalsusis Vilkelis</itunes:name><itunes:email>labas@vilkelis.app</itunes:email></itunes:owner><itunes:image href="https://rss.vilkelis.app/vilkelis/cover.jpg"/><itunes:category text="Kids &amp; Family"><itunes:category text="Stories for Kids"/></itunes:category><itunes:explicit>false</itunes:explicit><itunes:type>episodic</itunes:type>
 <item><title>Vytautas ir Žalgiris</title><description>Vilkelis susipyko su draugu dėl kamuolio. Pusbroliai Vytautas ir Jogaila kadaise irgi buvo smarkiai susipykę, bet susitaikė ir kartu stojo prieš kryžiuočius. Keliaujame su jų kariais prie Žalgirio. Kodėl mūšio viduryje lietuviai staiga nujojo tolyn?
 
 Naujas žodis šioje istorijoje: taika.
@@ -8,7 +8,7 @@ Smalsusis Vilkelis: Lietuvos istorija vaikams ir visai šeimai, papasakota lėta
 
 Šįvakar paklauskite vienas kito, kaip susitaikote, kai susipykstate.
 
-Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.gytis.here/vilkelis/</link><enclosure url="https://rss.gytis.here/vilkelis/05-vytautas.mp3" length="5347933" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-05-vytautas</guid><pubDate>Tue, 22 Dec 2026 16:00:09 +0000</pubDate><itunes:duration>334</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.vilkelis.app/vilkelis/</link><enclosure url="https://rss.vilkelis.app/vilkelis/05-vytautas.mp3" length="5347933" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-05-vytautas</guid><pubDate>Tue, 22 Dec 2026 16:00:09 +0000</pubDate><itunes:duration>334</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
 <item><title>Kalėdos aplink pasaulį</title><description>Vilkelis parašė laišką Kalėdų Seneliui, bet vėjas pagriebė laišką ir nunešė. Kartu su laišku vilkiukas nuskrenda į Laplandiją, Ameriką, Australiją, Meksiką ir Filipinus ir pamato, kaip Kalėdų laukia vaikai visame pasaulyje. Ar Kalėdų Senelis perskaitys jo laišką?
 
 Naujas žodis šioje istorijoje: tradicija.
@@ -17,7 +17,7 @@ Smalsusis Vilkelis: Lietuvos istorija vaikams ir visai šeimai, papasakota lėta
 
 Šįvakar papasakokite vaikui, kokia yra jūsų šeimos Kalėdų tradicija. Gal kartu parašysite laišką Kalėdų Seneliui?
 
-Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.gytis.here/vilkelis/</link><enclosure url="https://rss.gytis.here/vilkelis/23-kaledos.mp3" length="5698183" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-23-kaledos</guid><pubDate>Mon, 21 Dec 2026 17:00:08 +0000</pubDate><itunes:duration>356</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.vilkelis.app/vilkelis/</link><enclosure url="https://rss.vilkelis.app/vilkelis/23-kaledos.mp3" length="5698183" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-23-kaledos</guid><pubDate>Mon, 21 Dec 2026 17:00:08 +0000</pubDate><itunes:duration>356</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
 <item><title>Kaip atsirado Kūčios?</title><description>Šiandien Kūčios, ir Vilkelis nori sužinoti, kas jas sugalvojo. Kartu keliaujame į labai senus laikus, į Vilnių pas Jogailą ir Vytautą, į seną kaimą ir į miesto butą, kai šių dienų seneliai dar buvo vaikai. Sužinosime, kuo kvepia kūčia ir kodėl po staltiese klojamas šienas.
 
 Naujas žodis šioje istorijoje: kūčia.
@@ -26,7 +26,7 @@ Smalsusis Vilkelis: Lietuvos istorija vaikams ir visai šeimai, papasakota lėta
 
 Šįvakar paklauskite senelių, kaip jie šventė Kūčias, kai buvo maži.
 
-Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.gytis.here/vilkelis/</link><enclosure url="https://rss.gytis.here/vilkelis/25-kuciu-istorija.mp3" length="6827824" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-25-kuciu-istorija</guid><pubDate>Sun, 20 Dec 2026 14:16:14 +0000</pubDate><itunes:duration>427</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.vilkelis.app/vilkelis/</link><enclosure url="https://rss.vilkelis.app/vilkelis/25-kuciu-istorija.mp3" length="6827824" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-25-kuciu-istorija</guid><pubDate>Sun, 20 Dec 2026 14:16:14 +0000</pubDate><itunes:duration>427</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
 <item><title>Kalavijuočiai ir Saulės mūšis</title><description>Vilkelis sutinka kalavijuočius: riterius baltais apsiaustais su raudonu kryžiumi ir ilgu kardu, kalaviju. Jie norėjo užimti svetimas žemes, o kaimynų šeimos tuo metu dažnai susipykdavo. Vieną rudenį, per lietų ir purvą, kalavijuočiai atkeliavo į Saulės žemę. Kas juos ten pasitiko ir kas nutiko?
 
 Naujas žodis šioje istorijoje: vienybė.
@@ -35,7 +35,7 @@ Smalsusis Vilkelis: Lietuvos istorija vaikams ir visai šeimai, papasakota lėta
 
 Kai būsite Šiauliuose, prisiminkite Saulės mūšį: jo dieną miestas švenčia savo gimtadienį!
 
-Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.gytis.here/vilkelis/</link><enclosure url="https://rss.gytis.here/vilkelis/04-kalavijuociai.mp3" length="4599368" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-04-kalavijuociai</guid><pubDate>Sat, 12 Dec 2026 09:56:50 +0000</pubDate><itunes:duration>287</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.vilkelis.app/vilkelis/</link><enclosure url="https://rss.vilkelis.app/vilkelis/04-kalavijuociai.mp3" length="4599368" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-04-kalavijuociai</guid><pubDate>Sat, 12 Dec 2026 09:56:50 +0000</pubDate><itunes:duration>287</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
 <item><title>Kas tie kryžiuočiai?</title><description>Smalsusis Vilkelis nori sužinoti, kas tie kryžiuočiai ir ar jie tikrai buvo tokie baisūs kaip pasakų pabaisos. Pasirodo, tai buvo riteriai, kurie atkeliavo į naują kraštą, statė labai tvirtas pilis ir labai norėjo mūsų žemių. Lietuviai gynė savo kraštą apie du šimtus metų, o tada Vytautas ir Jogaila susitiko ir kartu sugalvojo planą. Koks buvo tas planas?
 
 Naujas žodis šioje istorijoje: riteris.
@@ -44,7 +44,7 @@ Smalsusis Vilkelis: Lietuvos istorija vaikams nuo 3 metų ir visai šeimai, papa
 
 Kai būsite Kaune ar Veliuonoje, papasakokite vaikui, kad kadaise čia stovėjo lietuvių pilys, kurios gynė mūsų kraštą. O namuose kartu pastatykite savo pilį iš kaladėlių ar pagalvių!
 
-Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.gytis.here/vilkelis/</link><enclosure url="https://rss.gytis.here/vilkelis/03-kas.mp3" length="4491850" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-03-kas</guid><pubDate>Mon, 07 Dec 2026 15:56:25 +0000</pubDate><itunes:duration>281</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.vilkelis.app/vilkelis/</link><enclosure url="https://rss.vilkelis.app/vilkelis/03-kas.mp3" length="4491850" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-03-kas</guid><pubDate>Mon, 07 Dec 2026 15:56:25 +0000</pubDate><itunes:duration>281</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
 <item><title>Mindaugas, pirmasis karalius</title><description>Seniai seniai Lietuvoje buvo daug mažų kraštų, ir kiekvieną valdė savo kunigaikštis. Kunigaikštis Mindaugas pradėjo jungti mažus kraštus į vieną didelę Lietuvą, nors ne visi kunigaikščiai to norėjo. O tada Rygoje sukūrė net dvi karūnas. Kam jų reikėjo?
 
 Naujas žodis šioje istorijoje: karalius.
@@ -53,7 +53,7 @@ Smalsusis Vilkelis: Lietuvos istorija vaikams nuo 3 metų ir visai šeimai, papa
 
 Kai būsite Vilniuje, aplankykite karaliaus Mindaugo paminklą. O liepos šeštąją, Valstybės dienos vakarą, pagiedokite himną kartu su visa Lietuva!
 
-Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.gytis.here/vilkelis/</link><enclosure url="https://rss.gytis.here/vilkelis/02-mindaugas.mp3" length="5270926" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-02-mindaugas</guid><pubDate>Wed, 02 Dec 2026 06:00:26 +0000</pubDate><itunes:duration>329</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.vilkelis.app/vilkelis/</link><enclosure url="https://rss.vilkelis.app/vilkelis/02-mindaugas.mp3" length="5270926" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-02-mindaugas</guid><pubDate>Wed, 02 Dec 2026 06:00:26 +0000</pubDate><itunes:duration>329</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
 <item><title>Gediminas ir geležinis vilkas</title><description>Seniai seniai kunigaikštis Gediminas susapnavo geležinį vilką, kuris stovėjo ant kalno ir staugė lyg šimtas vilkų. Ką reiškė šis sapnas? Išmintingasis žynys Lizdeika jį paaiškino – ir taip, sako padavimas, atsirado Vilnius.
 
 Naujas žodis šioje istorijoje: kunigaikštis.
@@ -62,5 +62,5 @@ Smalsusis Vilkelis: Lietuvos istorija vaikams nuo 3 metų ir visai šeimai, papa
 
 Kai būsite Vilniuje, užlipkite ant Gedimino kalno ir pasisveikinkite su bronziniu vilku!
 
-Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.gytis.here/vilkelis/</link><enclosure url="https://rss.gytis.here/vilkelis/01-gediminas.mp3" length="5051600" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-01-gediminas</guid><pubDate>Mon, 30 Nov 2026 22:00:05 +0000</pubDate><itunes:duration>316</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
+Balsas sukurtas dirbtiniu intelektu.</description><link>https://rss.vilkelis.app/vilkelis/</link><enclosure url="https://rss.vilkelis.app/vilkelis/01-gediminas.mp3" length="5051600" type="audio/mpeg"/><guid isPermaLink="false">smalsusis-vilkelis-01-gediminas</guid><pubDate>Mon, 30 Nov 2026 22:00:05 +0000</pubDate><itunes:duration>316</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:episodeType>full</itunes:episodeType></item>
 </channel></rss>
